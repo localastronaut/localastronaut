@@ -287,8 +287,12 @@
       "claude": 233630
     },
     "2026-11-27": {
-      "claude": 100907,
-      "codex": 208378
+      "claude": 101672,
+      "codex": 210550
+    },
+    "2026-11-28": {
+      "claude": 217669,
+      "codex": 273447
     }
   },
   "daily_work_totals": {
@@ -386,11 +390,12 @@
     "2026-11-23": 783958,
     "2026-11-24": 1052782,
     "2026-11-25": 233630,
-    "2026-11-27": 309285
+    "2026-11-27": 312222,
+    "2026-11-28": 491116
   },
   "sources": [
     {
-      "active_days": 94,
+      "active_days": 95,
       "current_streak": 1,
       "daily_work": {
         "2026-06-10": 15575,
@@ -486,20 +491,21 @@
         "2026-11-23": 602833,
         "2026-11-24": 490186,
         "2026-11-25": 233630,
-        "2026-11-27": 100907
+        "2026-11-27": 101672,
+        "2026-11-28": 217669
       },
       "errors": [],
       "favorite_model": "Fable 5 2",
       "id": "claude",
       "label": "Claude Code",
-      "lifetime_tokens": 174036250,
+      "lifetime_tokens": 174254684,
       "longest_streak": 24,
       "longest_task_seconds": 0,
       "mode": "live local",
       "note": "",
       "peak_tokens": 40534298,
-      "sessions": 425,
-      "work_tokens": 174036250
+      "sessions": 426,
+      "work_tokens": 174254684
     },
     {
       "active_days": 5,
@@ -509,7 +515,8 @@
         "2026-11-13": 140821,
         "2026-11-23": 181125,
         "2026-11-24": 562596,
-        "2026-11-27": 208378
+        "2026-11-27": 210550,
+        "2026-11-28": 273447
       },
       "errors": [],
       "favorite_model": "GPT-5.5",
@@ -522,7 +529,7 @@
       "note": "Lifetime total comes from the Codex token activity screen; local SQLite supplies available daily detail.",
       "peak_tokens": 310000000,
       "sessions": 16,
-      "work_tokens": 1728104
+      "work_tokens": 2003723
     },
     {
       "active_days": 1,
@@ -547,19 +554,19 @@
   "token_efficiency": {
     "building": 2,
     "shipped": 5,
-    "tokens_per_ship": 4215105,
-    "tracked_tokens": 21075527
+    "tokens_per_ship": 4243990,
+    "tracked_tokens": 21219951
   },
   "totals": {
-    "active_days": 95,
+    "active_days": 96,
     "current_streak": 1,
-    "fair_tokens": 175783505,
+    "fair_tokens": 176277558,
     "favorite_model": "Fable 5 2",
-    "lifetime_tokens": 5474055401,
+    "lifetime_tokens": 5474273835,
     "longest_streak": 24,
     "longest_task_seconds": 7560,
     "peak_tokens": 310000000,
-    "sessions": 442
+    "sessions": 443
   },
   "updated_at": "2026-11-27"
 }
