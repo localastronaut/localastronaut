@@ -699,7 +699,7 @@
     <rect x="696" y="179" width="9" height="9" rx="2" fill="#9f5d49"><title>2026-11-29: Claude Code 31.2K tokens</title></rect>
     <rect x="708" y="107" width="9" height="9" rx="2" fill="#8e5544"><title>2026-11-30: Claude Code 3.3K tokens</title></rect>
     <rect x="708" y="119" width="9" height="9" rx="2" fill="#1c2128"><title>2026-12-01: no Claude Code</title></rect>
-    <rect x="708" y="131" width="9" height="9" rx="2" fill="#ae634c"><title>2026-12-02: Claude Code 224.1K tokens</title></rect>
+    <rect x="708" y="131" width="9" height="9" rx="2" fill="#b0644d"><title>2026-12-02: Claude Code 287.1K tokens</title></rect>
     <circle cx="4" cy="211" r="4" fill="#9ea7b3"/><text x="14" y="215" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Grok</text><text x="14" y="231" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">19.2K</text>
     <rect x="132" y="204" width="9" height="9" rx="2" fill="#1c2128"><title>2025-12-29: no Grok</title></rect>
     <rect x="132" y="216" width="9" height="9" rx="2" fill="#1c2128"><title>2025-12-30: no Grok</title></rect>
