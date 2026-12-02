@@ -301,7 +301,7 @@
       "claude": 3292
     },
     "2026-12-02": {
-      "claude": 287130
+      "claude": 702407
     }
   },
   "daily_work_totals": {
@@ -403,7 +403,7 @@
     "2026-11-28": 1128172,
     "2026-11-29": 31206,
     "2026-11-30": 3292,
-    "2026-12-02": 287130
+    "2026-12-02": 702407
   },
   "sources": [
     {
@@ -507,20 +507,20 @@
         "2026-11-28": 854725,
         "2026-11-29": 31206,
         "2026-11-30": 3292,
-        "2026-12-02": 287130
+        "2026-12-02": 702407
       },
       "errors": [],
       "favorite_model": "Fable 5 2",
       "id": "claude",
       "label": "Claude Code",
-      "lifetime_tokens": 175213368,
+      "lifetime_tokens": 175628645,
       "longest_streak": 24,
       "longest_task_seconds": 0,
       "mode": "live local",
       "note": "",
       "peak_tokens": 40534298,
       "sessions": 435,
-      "work_tokens": 175213368
+      "work_tokens": 175628645
     },
     {
       "active_days": 5,
@@ -575,9 +575,9 @@
   "totals": {
     "active_days": 99,
     "current_streak": 1,
-    "fair_tokens": 177236242,
+    "fair_tokens": 177651519,
     "favorite_model": "Fable 5 2",
-    "lifetime_tokens": 5475232519,
+    "lifetime_tokens": 5475647796,
     "longest_streak": 24,
     "longest_task_seconds": 7560,
     "peak_tokens": 310000000,
