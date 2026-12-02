@@ -291,8 +291,17 @@
       "codex": 210550
     },
     "2026-11-28": {
-      "claude": 680876,
+      "claude": 854725,
       "codex": 273447
+    },
+    "2026-11-29": {
+      "claude": 31206
+    },
+    "2026-11-30": {
+      "claude": 3292
+    },
+    "2026-12-02": {
+      "claude": 224134
     }
   },
   "daily_work_totals": {
@@ -391,12 +400,15 @@
     "2026-11-24": 1052782,
     "2026-11-25": 233630,
     "2026-11-27": 312222,
-    "2026-11-28": 954323
+    "2026-11-28": 1128172,
+    "2026-11-29": 31206,
+    "2026-11-30": 3292,
+    "2026-12-02": 224134
   },
   "sources": [
     {
-      "active_days": 95,
-      "current_streak": 2,
+      "active_days": 98,
+      "current_streak": 1,
       "daily_work": {
         "2026-06-10": 15575,
         "2026-06-13": 56044,
@@ -492,20 +504,23 @@
         "2026-11-24": 490186,
         "2026-11-25": 233630,
         "2026-11-27": 101672,
-        "2026-11-28": 680876
+        "2026-11-28": 854725,
+        "2026-11-29": 31206,
+        "2026-11-30": 3292,
+        "2026-12-02": 224134
       },
       "errors": [],
       "favorite_model": "Fable 5 2",
       "id": "claude",
       "label": "Claude Code",
-      "lifetime_tokens": 174717891,
+      "lifetime_tokens": 175150372,
       "longest_streak": 24,
       "longest_task_seconds": 0,
       "mode": "live local",
       "note": "",
       "peak_tokens": 40534298,
-      "sessions": 426,
-      "work_tokens": 174717891
+      "sessions": 435,
+      "work_tokens": 175150372
     },
     {
       "active_days": 5,
@@ -554,19 +569,19 @@
   "token_efficiency": {
     "building": 2,
     "shipped": 5,
-    "tokens_per_ship": 4323486,
-    "tracked_tokens": 21617434
+    "tokens_per_ship": 4324470,
+    "tracked_tokens": 21622354
   },
   "totals": {
-    "active_days": 96,
-    "current_streak": 2,
-    "fair_tokens": 176740765,
+    "active_days": 99,
+    "current_streak": 1,
+    "fair_tokens": 177173246,
     "favorite_model": "Fable 5 2",
-    "lifetime_tokens": 5474737042,
+    "lifetime_tokens": 5475169523,
     "longest_streak": 24,
     "longest_task_seconds": 7560,
     "peak_tokens": 310000000,
-    "sessions": 443
+    "sessions": 452
   },
-  "updated_at": "2026-11-28"
+  "updated_at": "2026-12-02"
 }
