@@ -813,7 +813,9 @@ def compute_efficiency(project_tokens: dict[str, int], tracked: list[dict]) -> d
         total += sum(v for k, v in project_tokens.items()
                      if any(m in k.lower() for m in patterns))
         if p.get("status") == "shipped":
-            shipped += 1
+            # one entry can stand for several public releases (a family of
+            # apps worked on in one folder); "ships" says how many
+            shipped += max(1, int(p.get("ships", 1)))
         elif p.get("status") == "building":
             building += 1
     return {
@@ -837,7 +839,7 @@ def generate_svg(sources: list[SourceStats], combined: dict[str, Any],
     lifetime = combined["lifetime_total"]
     eff = efficiency
 
-    # top band: token-efficiency headline (left) · most-used ranking (right)
+    # top band: total-usage headline (left) · most-used ranking (right)
     y_meta = 24
     eff_num_y = 64
     eff_sub_y = 86
@@ -848,21 +850,19 @@ def generate_svg(sources: list[SourceStats], combined: dict[str, Any],
     y_lanes = max(eff_sub_y, bars_y + share_h) + 30
     H = y_lanes + lanes_h + pad
 
-    eff_num = f'{fmt_n(eff.get("tokens_per_ship", 0))}' if eff.get("tokens_per_ship") else "—"
-
     p: list[str] = [
         f'<rect width="{W}" height="{H}" rx="14" fill="{BG}" stroke="{BORDER}"/>',
         # label row: metric name (left) + handle/freshness (right)
         f'<text x="{pad}" y="{y_meta}" fill="{MUTED}" font-size="11" letter-spacing="0.5" '
-        f'font-family="{FONT}">TOKEN-EFFICIENCY <tspan fill="{DIM}" letter-spacing="0">· tokens per public ship</tspan></text>',
+        f'font-family="{FONT}">TOTAL USAGE <tspan fill="{DIM}" letter-spacing="0">· tokens across every AI coding tool</tspan></text>',
         f'<text x="{W - pad}" y="{y_meta}" fill="{DIM}" font-size="11" font-family="{MONO}" '
         f'text-anchor="end">@{e(username)} · updated {today.isoformat()}</text>',
-        # efficiency headline number (left)
+        # total-usage headline number (left)
         f'<text x="{pad}" y="{eff_num_y}" fill="{TEXT}" font-size="38" font-weight="800" '
-        f'font-family="{FONT}">{eff_num}<tspan fill="{MUTED}" font-size="16" font-weight="500"> / ship</tspan></text>',
+        f'font-family="{FONT}">{fmt_n(lifetime)}<tspan fill="{MUTED}" font-size="16" font-weight="500"> tokens</tspan></text>',
         f'<text x="{pad}" y="{eff_sub_y}" fill="{MUTED}" font-size="11.5" font-family="{FONT}">'
-        f'{eff.get("shipped", 0)} shipped · {eff.get("building", 0)} building · '
-        f'<tspan fill="{DIM}">{fmt_n(lifetime)}+ tokens all-time</tspan></text>',
+        f'{fmt_n(fair)} work tokens · {combined["sessions"]:,} sessions · '
+        f'<tspan fill="{DIM}">{combined["active_days"]} active days</tspan></text>',
         # most-used ranking (right)
         share_bars(sources, fair, bars_x, bars_y, bars_w),
         # activity timeline, one lane per tool (full width)
@@ -870,7 +870,7 @@ def generate_svg(sources: list[SourceStats], combined: dict[str, Any],
     ]
     return (f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
             f'xmlns="http://www.w3.org/2000/svg" role="img" '
-            f'aria-label="AI coding token-efficiency">\n  ' + "\n  ".join(p) + "\n</svg>")
+            f'aria-label="AI coding token usage">\n  ' + "\n  ".join(p) + "\n</svg>")
 
 
 def write_summary(path: Path, sources: list[SourceStats], combined: dict[str, Any],
