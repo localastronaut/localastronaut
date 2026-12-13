@@ -278,16 +278,18 @@
     },
     "2026-11-24": {
       "claude": 490186,
-      "codex": 156475
+      "codex": 305982
     },
     "2026-11-25": {
       "claude": 233630
     },
     "2026-11-27": {
-      "claude": 101672
+      "claude": 101672,
+      "codex": 132328
     },
     "2026-11-28": {
-      "claude": 854725
+      "claude": 854725,
+      "codex": 194241
     },
     "2026-11-29": {
       "claude": 31206
@@ -337,8 +339,8 @@
       "codex": 426778
     },
     "2026-12-13": {
-      "claude": 862784,
-      "codex": 281975
+      "claude": 1431254,
+      "codex": 941890
     }
   },
   "daily_work_totals": {
@@ -434,10 +436,10 @@
     "2026-11-21": 612537,
     "2026-11-22": 401535,
     "2026-11-23": 602833,
-    "2026-11-24": 646661,
+    "2026-11-24": 796168,
     "2026-11-25": 233630,
-    "2026-11-27": 101672,
-    "2026-11-28": 854725,
+    "2026-11-27": 234000,
+    "2026-11-28": 1048966,
     "2026-11-29": 31206,
     "2026-11-30": 3292,
     "2026-12-02": 3230994,
@@ -451,12 +453,12 @@
     "2026-12-10": 3958252,
     "2026-12-11": 2975266,
     "2026-12-12": 4249432,
-    "2026-12-13": 1144759
+    "2026-12-13": 2373144
   },
   "sources": [
     {
       "active_days": 109,
-      "current_streak": 11,
+      "current_streak": 12,
       "daily_work": {
         "2026-06-10": 15575,
         "2026-06-13": 56044,
@@ -566,26 +568,28 @@
         "2026-12-10": 3874178,
         "2026-12-11": 2975266,
         "2026-12-12": 3822654,
-        "2026-12-13": 862784
+        "2026-12-13": 1431254
       },
       "errors": [],
       "favorite_model": "Fable 5 2",
       "id": "claude",
       "label": "Claude Code",
-      "lifetime_tokens": 211042835,
+      "lifetime_tokens": 211611305,
       "longest_streak": 24,
       "longest_task_seconds": 0,
       "mode": "live local",
       "note": "",
       "peak_tokens": 40534298,
-      "sessions": 639,
-      "work_tokens": 211042835
+      "sessions": 642,
+      "work_tokens": 211611305
     },
     {
       "active_days": 5,
       "current_streak": 2,
       "daily_work": {
-        "2026-11-24": 156475,
+        "2026-11-24": 305982,
+        "2026-11-27": 132328,
+        "2026-11-28": 194241,
         "2026-12-04": 278720,
         "2026-12-05": 143321,
         "2026-12-06": 726766,
@@ -594,7 +598,7 @@
         "2026-12-09": 409697,
         "2026-12-10": 84074,
         "2026-12-12": 426778,
-        "2026-12-13": 281975
+        "2026-12-13": 941890
       },
       "errors": [],
       "favorite_model": "GPT-5.5",
@@ -606,8 +610,8 @@
       "mode": "lifetime rollup + local detail",
       "note": "Lifetime total comes from the Codex token activity screen; local SQLite supplies available daily detail.",
       "peak_tokens": 310000000,
-      "sessions": 14,
-      "work_tokens": 4224538
+      "sessions": 16,
+      "work_tokens": 5360529
     },
     {
       "active_days": 1,
@@ -632,19 +636,19 @@
   "token_efficiency": {
     "building": 2,
     "shipped": 13,
-    "tokens_per_ship": 14498236,
-    "tracked_tokens": 188477068
+    "tokens_per_ship": 14606420,
+    "tracked_tokens": 189883466
   },
   "totals": {
     "active_days": 110,
-    "current_streak": 11,
-    "fair_tokens": 215286524,
+    "current_streak": 12,
+    "fair_tokens": 216990985,
     "favorite_model": "Fable 5 2",
-    "lifetime_tokens": 5511061986,
+    "lifetime_tokens": 5511630456,
     "longest_streak": 24,
     "longest_task_seconds": 7560,
     "peak_tokens": 310000000,
-    "sessions": 654
+    "sessions": 659
   },
-  "updated_at": "2026-12-12"
+  "updated_at": "2026-12-13"
 }
