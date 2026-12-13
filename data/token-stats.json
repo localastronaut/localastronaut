@@ -337,8 +337,8 @@
       "codex": 426778
     },
     "2026-12-13": {
-      "claude": 623888,
-      "codex": 263798
+      "claude": 854280,
+      "codex": 278645
     }
   },
   "daily_work_totals": {
@@ -451,7 +451,7 @@
     "2026-12-10": 3958252,
     "2026-12-11": 2975266,
     "2026-12-12": 4249432,
-    "2026-12-13": 887686
+    "2026-12-13": 1132925
   },
   "sources": [
     {
@@ -566,20 +566,20 @@
         "2026-12-10": 3874178,
         "2026-12-11": 2975266,
         "2026-12-12": 3822654,
-        "2026-12-13": 623888
+        "2026-12-13": 854280
       },
       "errors": [],
       "favorite_model": "Fable 5 2",
       "id": "claude",
       "label": "Claude Code",
-      "lifetime_tokens": 210803939,
+      "lifetime_tokens": 211034331,
       "longest_streak": 24,
       "longest_task_seconds": 0,
       "mode": "live local",
       "note": "",
       "peak_tokens": 40534298,
       "sessions": 639,
-      "work_tokens": 210803939
+      "work_tokens": 211034331
     },
     {
       "active_days": 5,
@@ -594,7 +594,7 @@
         "2026-12-09": 409697,
         "2026-12-10": 84074,
         "2026-12-12": 426778,
-        "2026-12-13": 263798
+        "2026-12-13": 278645
       },
       "errors": [],
       "favorite_model": "GPT-5.5",
@@ -607,7 +607,7 @@
       "note": "Lifetime total comes from the Codex token activity screen; local SQLite supplies available daily detail.",
       "peak_tokens": 310000000,
       "sessions": 14,
-      "work_tokens": 4206361
+      "work_tokens": 4221208
     },
     {
       "active_days": 1,
@@ -632,15 +632,15 @@
   "token_efficiency": {
     "building": 2,
     "shipped": 13,
-    "tokens_per_ship": 14490696,
-    "tracked_tokens": 188379051
+    "tokens_per_ship": 14497743,
+    "tracked_tokens": 188470660
   },
   "totals": {
     "active_days": 110,
     "current_streak": 11,
-    "fair_tokens": 215029451,
+    "fair_tokens": 215274690,
     "favorite_model": "Fable 5 2",
-    "lifetime_tokens": 5510823090,
+    "lifetime_tokens": 5511053482,
     "longest_streak": 24,
     "longest_task_seconds": 7560,
     "peak_tokens": 310000000,
