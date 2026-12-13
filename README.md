@@ -1,6 +1,6 @@
 # `@localastronaut`
 
-I build software in San Diego, mostly by myself, mostly with AI tools at my elbow. Two things get nearly all of it right now: **[Ferric](https://ferric.works)**, a family of music instruments for the Mac, iPhone and iPad, and the **[San Diego Institute of Technology](https://sandiegotech.org)**, a nonprofit school I'm building in the open.
+I surf, skateboard, and occasionally make software. A few things I'm stoked on right now: [Ferric](https://ferric.works/), a family of music instruments for the iPhone and Mac, and the [San Diego Institute of Technology](https://sandiegotech.org/), a nonprofit university.
 
 ---
 
