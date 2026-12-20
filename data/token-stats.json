@@ -363,8 +363,8 @@
       "codex": 360327
     },
     "2026-12-20": {
-      "claude": 1485906,
-      "codex": 952606
+      "claude": 2522109,
+      "codex": 1122998
     }
   },
   "daily_work_totals": {
@@ -484,12 +484,12 @@
     "2026-12-17": 3178736,
     "2026-12-18": 2042434,
     "2026-12-19": 4398202,
-    "2026-12-20": 2438512
+    "2026-12-20": 3645107
   },
   "sources": [
     {
       "active_days": 116,
-      "current_streak": 18,
+      "current_streak": 19,
       "daily_work": {
         "2026-06-10": 15575,
         "2026-06-13": 56044,
@@ -606,20 +606,20 @@
         "2026-12-17": 3178736,
         "2026-12-18": 2042434,
         "2026-12-19": 4037875,
-        "2026-12-20": 1485906
+        "2026-12-20": 2522109
       },
       "errors": [],
       "favorite_model": "Fable 5 2",
       "id": "claude",
       "label": "Claude Code",
-      "lifetime_tokens": 248578654,
+      "lifetime_tokens": 249614857,
       "longest_streak": 24,
       "longest_task_seconds": 0,
       "mode": "live local",
       "note": "",
       "peak_tokens": 40534298,
-      "sessions": 916,
-      "work_tokens": 248578654
+      "sessions": 924,
+      "work_tokens": 249614857
     },
     {
       "active_days": 5,
@@ -639,7 +639,7 @@
         "2026-12-13": 980051,
         "2026-12-16": 752923,
         "2026-12-19": 360327,
-        "2026-12-20": 952606
+        "2026-12-20": 1122998
       },
       "errors": [],
       "favorite_model": "GPT-5.5",
@@ -652,7 +652,7 @@
       "note": "Lifetime total comes from the Codex token activity screen; local SQLite supplies available daily detail.",
       "peak_tokens": 310000000,
       "sessions": 8,
-      "work_tokens": 6592707
+      "work_tokens": 6763099
     },
     {
       "active_days": 1,
@@ -677,19 +677,19 @@
   "token_efficiency": {
     "building": 2,
     "shipped": 13,
-    "tokens_per_ship": 17441365,
-    "tracked_tokens": 226737748
+    "tokens_per_ship": 17519225,
+    "tracked_tokens": 227749935
   },
   "totals": {
     "active_days": 117,
-    "current_streak": 18,
-    "fair_tokens": 255190512,
+    "current_streak": 19,
+    "fair_tokens": 256397107,
     "favorite_model": "Fable 5 2",
-    "lifetime_tokens": 5548597805,
+    "lifetime_tokens": 5549634008,
     "longest_streak": 24,
     "longest_task_seconds": 7560,
     "peak_tokens": 310000000,
-    "sessions": 925
+    "sessions": 933
   },
-  "updated_at": "2026-12-19"
+  "updated_at": "2026-12-20"
 }
