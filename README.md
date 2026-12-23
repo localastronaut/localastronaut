@@ -21,7 +21,7 @@ They're all free on the App Store. Right now I'm working on building tools to in
 
 A nonprofit college for art and technology in San Diego, built in the open.
 
-- **[The degree](https://learn.sandiegotech.org)**: a four-year BA in Technology, open to anyone. Forty-four courses. Taken by [forking the repo](https://github.com/sandiegotech/sdit).
+- **[The degree](https://learn.sandiegotech.org)**: a four-year BA in Technology, open to anyone. Forty-four courses.
 - **[Lectio](https://sandiegotech.org/lectio/)**: the great books in plain modern English. [Source](https://github.com/sandiegotech/Lectio).
 - **[The Daily](https://daily.sandiegotech.org)**: a weekly letter.
 - **[Website](https://github.com/sandiegotech/website)**: source for sandiegotech.org.
@@ -37,9 +37,32 @@ Contact: [brandon@sandiegotech.org](mailto:brandon@sandiegotech.org)
 - **[World of Crystal Nights](http://crystalnights.io)**: browser game with a soundtrack.
 - **[Harvard CS Classics](https://localastronaut.github.io/harvard-cs-classics/)**: web. Read and annotate classic computer science papers together.
 
-## How I build
+## Portfolio
+
+- **[Studio](https://localastronaut.github.io/studio/)**: my site. What I'm working on and how I make it.
+- **[How I Code](https://localastronaut.github.io/studio/how-i-code.html)**: a plain-English guide to the tools I use and how I organize a project.
+
+## How I code
 
 Software has changed drastically. The last few years have changed how I create things and given me more opportunity to really bring my ideas to life. I was never that great of a software engineer, so these tools have given me some cool opportunities, and hopefully I can show others how to make the most of them as well.
+
+The open projects here are MIT licensed, so you can run them or use one as the base for your own app.
+
+**Run one**
+
+```sh
+git clone https://github.com/localastronaut/Focus.git
+cd Focus
+open Focus.xcodeproj
+```
+
+Then press Run in Xcode. The Swift apps need a Mac with Xcode. The browser games have no build step: open `index.html`. Each repo's README has its own steps under "Run it".
+
+**Use one as a base**
+
+1. Fork the repo, or download it as a ZIP from the green Code button.
+2. Rename the app and change the bundle ID in the project settings.
+3. Open it with an AI coding tool and tell it what you want to change.
 
 I mostly use Claude Code, plus ChatGPT's Codex, and lately a lot of Grok. This card is drawn from my own logs and updates itself.
 
