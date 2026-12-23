@@ -359,7 +359,7 @@
     <rect x="837" y="100" width="12" height="12" rx="2" fill="#cd7154"><title>2026-12-20: Claude Code 510.4M tokens</title></rect>
     <rect x="852" y="10" width="12" height="12" rx="2" fill="#d37456"><title>2026-12-21: Claude Code 767.3M tokens</title></rect>
     <rect x="852" y="25" width="12" height="12" rx="2" fill="#bf6b50"><title>2026-12-22: Claude Code 201.5M tokens</title></rect>
-    <rect x="852" y="40" width="12" height="12" rx="2" fill="#b2654d"><title>2026-12-23: Claude Code 91.6M tokens</title></rect>
+    <rect x="852" y="40" width="12" height="12" rx="2" fill="#b4664e"><title>2026-12-23: Claude Code 98.5M tokens</title></rect>
     <circle cx="4" cy="135" r="4" fill="#10a37f"/><text x="14" y="139" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">ChatGPT Codex</text><text x="14" y="155" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">6.2B tokens</text>
     <rect x="132" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no ChatGPT Codex</title></rect>
     <rect x="132" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no ChatGPT Codex</title></rect>
@@ -699,7 +699,7 @@
     <rect x="837" y="218" width="12" height="12" rx="2" fill="#128e71"><title>2026-12-20: ChatGPT Codex 157.4M tokens</title></rect>
     <rect x="852" y="128" width="12" height="12" rx="2" fill="#128c70"><title>2026-12-21: ChatGPT Codex 128.9M tokens</title></rect>
     <rect x="852" y="143" width="12" height="12" rx="2" fill="#12896e"><title>2026-12-22: ChatGPT Codex 100.0M tokens</title></rect>
-    <rect x="852" y="158" width="12" height="12" rx="2" fill="#128b6f"><title>2026-12-23: ChatGPT Codex 117.7M tokens</title></rect>
+    <rect x="852" y="158" width="12" height="12" rx="2" fill="#128b6f"><title>2026-12-23: ChatGPT Codex 121.5M tokens</title></rect>
     <circle cx="4" cy="253" r="4" fill="#9ea7b3"/><text x="14" y="257" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Grok</text><text x="14" y="273" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">activity · 28 days</text>
     <rect x="132" y="246" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no Grok</title></rect>
     <rect x="132" y="261" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no Grok</title></rect>
@@ -1018,7 +1018,7 @@
     <rect x="792" y="336" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-29: no Grok</title></rect>
     <rect x="807" y="246" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-30: no Grok</title></rect>
     <rect x="807" y="261" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-01: no Grok</title></rect>
-    <rect x="807" y="276" width="12" height="12" rx="2" fill="#6d757f"><title>2026-12-02: Grok Bot, 15 messages (tokens not metered)</title></rect>
+    <rect x="807" y="276" width="12" height="12" rx="2" fill="#7d858f"><title>2026-12-02: Grok Bot, 43 messages (tokens not metered)</title></rect>
     <rect x="807" y="291" width="12" height="12" rx="2" fill="#8b939f"><title>2026-12-03: Grok Bot, 110 messages (tokens not metered)</title></rect>
     <rect x="807" y="306" width="12" height="12" rx="2" fill="#7d8590"><title>2026-12-04: Grok Bot, 44 messages (tokens not metered)</title></rect>
     <rect x="807" y="321" width="12" height="12" rx="2" fill="#5e656f"><title>2026-12-05: Grok Bot, 5 messages (tokens not metered)</title></rect>
@@ -1026,19 +1026,19 @@
     <rect x="822" y="246" width="12" height="12" rx="2" fill="#848c97"><title>2026-12-07: Grok Bot, 68 messages (tokens not metered)</title></rect>
     <rect x="822" y="261" width="12" height="12" rx="2" fill="#6a727c"><title>2026-12-08: Grok Bot, 12 messages (tokens not metered)</title></rect>
     <rect x="822" y="276" width="12" height="12" rx="2" fill="#616871"><title>2026-12-09: Grok Bot, 6 messages (tokens not metered)</title></rect>
-    <rect x="822" y="291" width="12" height="12" rx="2" fill="#6e7680"><title>2026-12-10: Grok Bot, 16 messages (tokens not metered)</title></rect>
-    <rect x="822" y="306" width="12" height="12" rx="2" fill="#6c747e"><title>2026-12-11: Grok Bot, 14 messages (tokens not metered)</title></rect>
+    <rect x="822" y="291" width="12" height="12" rx="2" fill="#757d87"><title>2026-12-10: Grok Bot, 26 messages (tokens not metered)</title></rect>
+    <rect x="822" y="306" width="12" height="12" rx="2" fill="#727a84"><title>2026-12-11: Grok Bot, 21 messages (tokens not metered)</title></rect>
     <rect x="822" y="321" width="12" height="12" rx="2" fill="#79818b"><title>2026-12-12: Grok Bot, 33 messages (tokens not metered)</title></rect>
-    <rect x="822" y="336" width="12" height="12" rx="2" fill="#656c76"><title>2026-12-13: Grok Bot, 8 messages (tokens not metered)</title></rect>
+    <rect x="822" y="336" width="12" height="12" rx="2" fill="#666d77"><title>2026-12-13: Grok Bot, 9 messages (tokens not metered)</title></rect>
     <rect x="837" y="246" width="12" height="12" rx="2" fill="#5e656f"><title>2026-12-14: Grok Bot, 5 messages (tokens not metered)</title></rect>
-    <rect x="837" y="261" width="12" height="12" rx="2" fill="#777f8a"><title>2026-12-15: Grok Bot, 30 messages (tokens not metered)</title></rect>
-    <rect x="837" y="276" width="12" height="12" rx="2" fill="#8e97a2"><title>2026-12-16: Grok Bot, 138 messages (tokens not metered)</title></rect>
+    <rect x="837" y="261" width="12" height="12" rx="2" fill="#79818b"><title>2026-12-15: Grok Bot, 33 messages (tokens not metered)</title></rect>
+    <rect x="837" y="276" width="12" height="12" rx="2" fill="#8f98a3"><title>2026-12-16: Grok Bot, 145 messages (tokens not metered)</title></rect>
     <rect x="837" y="291" width="12" height="12" rx="2" fill="#878f9a"><title>2026-12-17: Grok Bot, 84 messages (tokens not metered)</title></rect>
     <rect x="837" y="306" width="12" height="12" rx="2" fill="#6d757f"><title>2026-12-18: Grok Bot, 15 messages (tokens not metered)</title></rect>
     <rect x="837" y="321" width="12" height="12" rx="2" fill="#777f89"><title>2026-12-19: Grok Bot, 29 messages (tokens not metered)</title></rect>
     <rect x="837" y="336" width="12" height="12" rx="2" fill="#7c848e"><title>2026-12-20: Grok Bot, 40 messages (tokens not metered)</title></rect>
     <rect x="852" y="246" width="12" height="12" rx="2" fill="#929ba6"><title>2026-12-21: Grok Bot, 179 messages (tokens not metered)</title></rect>
     <rect x="852" y="261" width="12" height="12" rx="2" fill="#9ea7b3"><title>2026-12-22: Grok Bot, 388 messages (tokens not metered)</title></rect>
-    <rect x="852" y="276" width="12" height="12" rx="2" fill="#8e97a2"><title>2026-12-23: Grok Bot, 138 messages (tokens not metered)</title></rect>
+    <rect x="852" y="276" width="12" height="12" rx="2" fill="#8e97a2"><title>2026-12-23: Grok Bot, 139 messages (tokens not metered)</title></rect>
   </g>
 </svg>
