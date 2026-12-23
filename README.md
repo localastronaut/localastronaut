@@ -32,7 +32,7 @@ Contact: [brandon@sandiegotech.org](mailto:brandon@sandiegotech.org)
 
 - **[The Gallery](https://github.com/localastronaut/Gallery)**: Apple TV. One painting at a time, with music from when it was made.
 - **[Focus](https://github.com/localastronaut/Focus)**: iPhone and Mac. A timer for deep work.
-- **[Scope](https://github.com/localastronaut/Scope)**: Mac. System stats in the menu bar.
+- **[Disko](https://github.com/localastronaut/Disko)**: Mac. System stats in the menu bar.
 - **[Dear Tomorrow](https://localastronaut.github.io/dear-tomorrow/)**: browser game. Run an art house in Oceanside.
 - **[World of Crystal Nights](http://crystalnights.io)**: browser game with a soundtrack.
 - **[Harvard CS Classics](https://localastronaut.github.io/harvard-cs-classics/)**: web. Read and annotate classic computer science papers together.
