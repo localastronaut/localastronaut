@@ -359,7 +359,7 @@
     <rect x="837" y="100" width="12" height="12" rx="2" fill="#cd7154"><title>2026-12-20: Claude Code 510.4M tokens</title></rect>
     <rect x="852" y="10" width="12" height="12" rx="2" fill="#d37456"><title>2026-12-21: Claude Code 767.3M tokens</title></rect>
     <rect x="852" y="25" width="12" height="12" rx="2" fill="#bf6b50"><title>2026-12-22: Claude Code 201.5M tokens</title></rect>
-    <rect x="852" y="40" width="12" height="12" rx="2" fill="#b4664e"><title>2026-12-23: Claude Code 99.1M tokens</title></rect>
+    <rect x="852" y="40" width="12" height="12" rx="2" fill="#b4664e"><title>2026-12-23: Claude Code 101.5M tokens</title></rect>
     <circle cx="4" cy="135" r="4" fill="#10a37f"/><text x="14" y="139" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">ChatGPT Codex</text><text x="14" y="155" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">6.2B tokens</text>
     <rect x="132" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no ChatGPT Codex</title></rect>
     <rect x="132" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no ChatGPT Codex</title></rect>
@@ -699,7 +699,7 @@
     <rect x="837" y="218" width="12" height="12" rx="2" fill="#128e71"><title>2026-12-20: ChatGPT Codex 157.4M tokens</title></rect>
     <rect x="852" y="128" width="12" height="12" rx="2" fill="#128c70"><title>2026-12-21: ChatGPT Codex 128.9M tokens</title></rect>
     <rect x="852" y="143" width="12" height="12" rx="2" fill="#12896e"><title>2026-12-22: ChatGPT Codex 100.0M tokens</title></rect>
-    <rect x="852" y="158" width="12" height="12" rx="2" fill="#128c6f"><title>2026-12-23: ChatGPT Codex 122.2M tokens</title></rect>
+    <rect x="852" y="158" width="12" height="12" rx="2" fill="#128c6f"><title>2026-12-23: ChatGPT Codex 123.5M tokens</title></rect>
     <circle cx="4" cy="253" r="4" fill="#9ea7b3"/><text x="14" y="257" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Grok</text><text x="14" y="273" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">activity · 28 days</text>
     <rect x="132" y="246" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no Grok</title></rect>
     <rect x="132" y="261" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no Grok</title></rect>
