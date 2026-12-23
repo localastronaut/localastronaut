@@ -2,17 +2,14 @@
   "sources": [
     {
       "id": "codex",
-      "label": "Codex",
       "mode": "lifetime rollup + local detail",
-      "color": "#60a5fa",
       "total_tokens": 5300000000,
       "peak_tokens": 310000000,
       "longest_task_seconds": 7560,
       "current_streak": 2,
       "longest_streak": 20,
-      "favorite_model": "GPT-5.5",
       "include_in_total": true,
-      "note": "Lifetime total comes from the Codex token activity screen; local SQLite supplies available daily detail.",
+      "note": "Lifetime total read from the Codex token activity screen on as_of; the activity grid spreads it over those days. Days after as_of are counted from the local Codex database.",
       "activity_grid": {
         "start": "2025-06-30",
         "week_start": "monday",
@@ -74,7 +71,8 @@
           "0010021",
           "0000000"
         ]
-      }
+      },
+      "as_of": "2026-06-14"
     }
   ]
 }

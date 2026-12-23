@@ -37,6 +37,12 @@ CODEX_DB_CANDIDATES = [
 ]
 GROK_SESSIONS_DIR = Path.home() / ".grok" / "sessions"
 GROK_MODELS_CACHE = Path.home() / ".grok" / "models_cache.json"
+# Grok Bot (desktop app) runs its agents in the cloud and keeps no token
+# counts locally — only a rolling cache of recent chats. We count messages per
+# day from that cache and remember them here, since the cache rolls off.
+GROKBOT_CACHE_DIR = (Path.home() / "Library" / "Application Support" / "Grok Bot"
+                     / "sand-client-persistence")
+GROKBOT_ACTIVITY_STORE = Path(__file__).resolve().parent.parent / "data" / "grokbot-activity.json"
 
 # palette ----------------------------------------------------------------------
 BG = "#0d1117"
@@ -74,6 +80,10 @@ class SourceStats:
     daily_tokens: dict[str, int] = field(default_factory=dict)     # display/local
     daily_work: dict[str, int] = field(default_factory=dict)       # fair daily
     daily_activity: dict[str, int] = field(default_factory=dict)   # timeline lane
+    total_tokens: int = 0           # every token incl. cache — same basis per tool
+    daily_total: dict[str, int] = field(default_factory=dict)      # all tokens/day
+    estimated_days: set[str] = field(default_factory=set)          # spread from a rollup
+    recent_models: Counter[str] = field(default_factory=Counter)   # last 30 days
     model_tokens: Counter[str] = field(default_factory=Counter)
     favorite_model: str = ""
     active_days: int = 0
@@ -84,6 +94,8 @@ class SourceStats:
     include_in_total: bool = True
     note: str = ""
     errors: list[str] = field(default_factory=list)
+    daily_msgs: dict[str, int] = field(default_factory=dict)       # activity with no token count
+    as_of: str = ""                 # manual rollup: date the lifetime figure was read
 
     def finalize(self, today: dt.date) -> None:
         self.daily_tokens = {
@@ -109,8 +121,17 @@ class SourceStats:
             self.active_days = len(self.daily_activity or self.daily_tokens)
         if not self.peak_tokens:
             self.peak_tokens = max(self.daily_tokens.values(), default=0)
-        if self.model_tokens and not self.favorite_model:
-            self.favorite_model = pretty_model(self.model_tokens.most_common(1)[0][0])
+        if not self.daily_total:
+            self.daily_total = dict(self.daily_work)
+        self.daily_total = {
+            day: int(tok) for day, tok in sorted(self.daily_total.items()) if int(tok) > 0
+        }
+        if not self.total_tokens:
+            self.total_tokens = sum(self.daily_total.values())
+        self.lifetime_tokens = max(self.lifetime_tokens, self.total_tokens)
+        models = self.recent_models or self.model_tokens
+        if models and not self.favorite_model:
+            self.favorite_model = pretty_model(models.most_common(1)[0][0])
         active = set(self.daily_activity) or set(self.daily_tokens)
         if active:
             cur, longest = streaks(active, today)
@@ -179,9 +200,15 @@ def pretty_model(model: str) -> str:
     if model in known:
         return known[model]
     if model.startswith("claude-"):
-        return model.replace("claude-", "").replace("-", " ").title()
+        # claude-fable-5-2 -> "Fable 5.2"; drop a trailing date stamp
+        parts = [p for p in model[len("claude-"):].split("-") if not (p.isdigit() and len(p) == 8)]
+        words = [p.title() for p in parts if not p.isdigit()]
+        nums = [p for p in parts if p.isdigit()]
+        return " ".join(words + ([".".join(nums)] if nums else []))
     if model.startswith("gpt-"):
-        return model.upper()
+        # gpt-6.3-astra -> "GPT-6.3 Astra"
+        head, *rest = model[len("gpt-"):].split("-")
+        return " ".join(["GPT-" + head] + [r.title() for r in rest])
     return model.replace("_", " ").replace("-", " ").title() or ""
 
 
@@ -245,6 +272,58 @@ def token_count_from_usage(usage: dict[str, Any] | None) -> int:
     return int(usage.get("input_tokens") or 0) + int(usage.get("output_tokens") or 0)
 
 
+def total_from_usage(usage: dict[str, Any] | None) -> int:
+    """Every token the model processed: input, output and cache."""
+    if not isinstance(usage, dict):
+        return 0
+    return sum(int(usage.get(k) or 0) for k in (
+        "input_tokens", "output_tokens",
+        "cache_creation_input_tokens", "cache_read_input_tokens"))
+
+
+def claude_messages(files: list[str], errors: list[str] | None = None):
+    """Yield (file, day, model, work, total) once per assistant message.
+    Claude Code writes one log line per content block, each repeating the
+    message's usage, and resumed sessions copy earlier lines — so dedupe on
+    message id + request id and keep the largest reading."""
+    best: dict[tuple, tuple] = {}
+    anon = 0
+    for file_name in files:
+        try:
+            with open(file_name, encoding="utf-8", errors="ignore") as handle:
+                for line in handle:
+                    if '"usage"' not in line:
+                        continue
+                    try:
+                        event = json.loads(line)
+                    except json.JSONDecodeError:
+                        continue
+                    message = event.get("message") or {}
+                    if not isinstance(message, dict) or message.get("role") != "assistant":
+                        continue
+                    usage = message.get("usage")
+                    work = token_count_from_usage(usage)
+                    if work <= 0:
+                        continue
+                    if message.get("id"):
+                        key = (message.get("id"), event.get("requestId"))
+                    else:
+                        anon += 1
+                        key = ("anon", anon)
+                    total = total_from_usage(usage)
+                    prev = best.get(key)
+                    if prev and prev[4] >= total:
+                        continue
+                    model = message.get("model") or ""
+                    best[key] = (prev[0] if prev else file_name,
+                                 parse_iso_date(event.get("timestamp") or ""),
+                                 "" if model == "<synthetic>" else model, work, total)
+        except OSError as exc:
+            if errors is not None:
+                errors.append(f"{Path(file_name).name}: {exc}")
+    return best.values()
+
+
 def load_claude(today: dt.date) -> SourceStats:
     source = SourceStats(id="claude", label="Claude Code",
                          color=SOURCE_COLORS["claude"], mode="live local")
@@ -252,46 +331,22 @@ def load_claude(today: dt.date) -> SourceStats:
         source.note = "No ~/.claude/projects directory found"
         return source
 
-    for file_name in glob.glob(str(CLAUDE_PROJECTS_DIR / "**" / "*.jsonl"), recursive=True):
-        file_has_usage = False
-        first_seen = last_seen = None
-        try:
-            with open(file_name, encoding="utf-8", errors="ignore") as handle:
-                for line in handle:
-                    try:
-                        event = json.loads(line)
-                    except json.JSONDecodeError:
-                        continue
-                    message = event.get("message") or {}
-                    role = message.get("role") or ""
-                    timestamp = event.get("timestamp") or ""
-                    seen_at = parse_iso_datetime(timestamp)
-                    if seen_at:
-                        first_seen = min(first_seen, seen_at) if first_seen else seen_at
-                        last_seen = max(last_seen, seen_at) if last_seen else seen_at
-                    if role == "user":
-                        source.messages += 1
-                        continue
-                    if role != "assistant":
-                        continue
-                    tokens = token_count_from_usage(message.get("usage"))
-                    if tokens <= 0:
-                        continue
-                    source.messages += 1
-                    source.work_tokens += tokens
-                    file_has_usage = True
-                    model = message.get("model") or ""
-                    if model and model != "<synthetic>":
-                        source.model_tokens[model] += tokens
-                    day = parse_iso_date(timestamp)
-                    if day:
-                        source.daily_work[day] = source.daily_work.get(day, 0) + tokens
-        except OSError as exc:
-            source.errors.append(f"{Path(file_name).name}: {exc}")
-        if file_has_usage:
-            source.sessions += 1
-            # NOTE: file first→last span is unreliable as "task length" (sessions
-            # get resumed days later). Longest-task comes from manual-usage.json.
+    recent = (today - dt.timedelta(days=30)).isoformat()
+    files = glob.glob(str(CLAUDE_PROJECTS_DIR / "**" / "*.jsonl"), recursive=True)
+    session_files: set[str] = set()
+    for file_name, day, model, work, total in claude_messages(files, source.errors):
+        source.messages += 1
+        source.work_tokens += work
+        source.total_tokens += total
+        session_files.add(file_name)
+        if model:
+            source.model_tokens[model] += work
+            if day >= recent:
+                source.recent_models[model] += work
+        if day:
+            source.daily_work[day] = source.daily_work.get(day, 0) + work
+            source.daily_total[day] = source.daily_total.get(day, 0) + total
+    source.sessions = len(session_files)
 
     source.daily_tokens = dict(source.daily_work)
     source.tokens = source.work_tokens
@@ -299,10 +354,37 @@ def load_claude(today: dt.date) -> SourceStats:
     return source
 
 
+def codex_rollout_days(path: str | None) -> dict[str, int]:
+    """Tokens per day from one rollout's token_count events (weights only)."""
+    days: dict[str, int] = {}
+    if not path or not os.path.isfile(path):
+        return days
+    try:
+        with open(path, encoding="utf-8", errors="ignore") as handle:
+            for line in handle:
+                if '"token_count"' not in line:
+                    continue
+                try:
+                    ev = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                payload = ev.get("payload")
+                if not isinstance(payload, dict) or payload.get("type") != "token_count":
+                    continue
+                last = (payload.get("info") or {}).get("last_token_usage") or {}
+                tok = int(last.get("input_tokens") or 0) + int(last.get("output_tokens") or 0)
+                day = parse_iso_date(ev.get("timestamp") or "")
+                if tok > 0 and day:
+                    days[day] = days.get(day, 0) + tok
+    except OSError:
+        pass
+    return days
+
+
 def load_codex(today: dt.date) -> SourceStats:
     """Fair work-tokens from rollout JSONL (non-cached input + output), plus a
     SQLite pass for session count / longest task / local daily timeline."""
-    source = SourceStats(id="codex", label="Codex",
+    source = SourceStats(id="codex", label="ChatGPT Codex",
                          color=SOURCE_COLORS["codex"], mode="live local")
 
     # --- fair work tokens from rollout token_count events -------------------
@@ -343,13 +425,16 @@ def load_codex(today: dt.date) -> SourceStats:
                 source.sessions += 1
 
     # --- SQLite for local daily timeline + longest task ---------------------
-    db_path = next((p for p in CODEX_DB_CANDIDATES if p.exists()), None)
+    # Codex has moved this file between releases and left the old copy behind,
+    # so take whichever was written most recently.
+    db_path = max((p for p in CODEX_DB_CANDIDATES if p.exists()),
+                  key=lambda p: p.stat().st_mtime, default=None)
     if db_path:
         try:
             conn = sqlite3.connect(f"file:{db_path}?mode=ro", uri=True)
             conn.row_factory = sqlite3.Row
             rows = conn.execute(
-                "SELECT tokens_used, model, created_at, updated_at, "
+                "SELECT tokens_used, model, rollout_path, created_at, updated_at, "
                 "created_at_ms, updated_at_ms FROM threads WHERE tokens_used > 0"
             ).fetchall()
             conn.close()
@@ -363,6 +448,16 @@ def load_codex(today: dt.date) -> SourceStats:
             day = date_from_unix(updated)
             if day:
                 source.daily_tokens[day] = source.daily_tokens.get(day, 0) + tokens
+            # all-token series: spread the thread over the days its rollout
+            # shows it running; without a rollout, book it on its last day
+            spread = codex_rollout_days(row["rollout_path"]) or ({day: 1} if day else {})
+            weight = sum(spread.values())
+            for d, w in spread.items():
+                source.daily_total[d] = source.daily_total.get(d, 0) + round(tokens * w / weight)
+            if row["model"] and day and day >= (today - dt.timedelta(days=30)).isoformat():
+                source.recent_models[row["model"]] += tokens
+        sessions_db = len(rows)
+        source.sessions = max(source.sessions, sessions_db)
             # longest-task intentionally not derived from thread spans (reopened
             # threads inflate it); manual-usage.json supplies the real figure.
 
@@ -371,6 +466,38 @@ def load_codex(today: dt.date) -> SourceStats:
     source.tokens = source.work_tokens
     source.finalize(today)
     return source
+
+
+def grokbot_activity() -> dict[str, int]:
+    """Messages per day in Grok Bot, merged with what earlier runs saw."""
+    seen: dict[str, int] = {}
+    for fname in glob.glob(str(GROKBOT_CACHE_DIR / "*.kblob")):
+        try:
+            head, _, body = Path(fname).read_text(encoding="utf-8", errors="ignore").partition("\n")
+            if "transcript.replicas" not in head:
+                continue
+            entries = json.loads(body).get("value", {}).get("entries", [])
+        except (OSError, ValueError, AttributeError):
+            continue
+        for entry in entries:
+            if isinstance(entry, dict) and entry.get("kind") in ("message", "send-message"):
+                day = date_from_unix((entry.get("timestampMs") or 0) / 1000)
+                if day:
+                    seen[day] = seen.get(day, 0) + 1
+    try:
+        stored = json.loads(GROKBOT_ACTIVITY_STORE.read_text(encoding="utf-8")).get("messages_per_day", {})
+    except (OSError, ValueError):
+        stored = {}
+    merged = {d: max(int(stored.get(d, 0)), seen.get(d, 0)) for d in set(stored) | set(seen)}
+    merged = dict(sorted(merged.items()))
+    if merged != stored:
+        try:
+            GROKBOT_ACTIVITY_STORE.write_text(json.dumps({
+                "note": "Grok Bot messages per day (UTC). Counts only; the app keeps no token totals locally.",
+                "messages_per_day": merged}, indent=2) + "\n", encoding="utf-8")
+        except OSError:
+            pass
+    return merged
 
 
 def load_grok(today: dt.date) -> SourceStats:
@@ -428,6 +555,9 @@ def load_grok(today: dt.date) -> SourceStats:
 
     source.daily_tokens = dict(source.daily_work)
     source.tokens = source.work_tokens
+    source.daily_msgs = grokbot_activity()
+    for day in source.daily_msgs:
+        source.daily_activity.setdefault(day, 1)
     source.finalize(today)
     return source
 
@@ -487,12 +617,35 @@ def load_manual(path: Path, today: dt.date) -> list[SourceStats]:
         s.peak_tokens = as_int(item.get("peak_tokens", 0))
         s.longest_task_seconds = as_int(item.get("longest_task_seconds", 0))
         s.favorite_model = item.get("favorite_model", "")
+        s.as_of = str(item.get("as_of") or "")
         for day, value in expand_activity_grid(item.get("activity_grid")).items():
             s.daily_activity[day] = max(s.daily_activity.get(day, 0), value)
         for day, value in (item.get("daily_activity") or {}).items():
             s.daily_activity[str(day)] = max(s.daily_activity.get(str(day), 0), as_int(value))
         results.append(s)
     return results
+
+
+def apply_rollup(existing: SourceStats, m: SourceStats) -> None:
+    """A manual lifetime figure read on `as_of` covers everything up to that
+    day, including history the local logs never saw. Spread it over the days
+    the tool's own activity grid shows (weighted by level) and keep counting
+    from local logs after that."""
+    if not (m.lifetime_tokens and m.as_of):
+        return
+    weights = {d: v for d, v in m.daily_activity.items() if d <= m.as_of}
+    for d in existing.daily_total:
+        if d <= m.as_of:
+            weights.setdefault(d, 50)
+    if not weights:
+        return
+    after = {d: v for d, v in existing.daily_total.items() if d > m.as_of}
+    scale = m.lifetime_tokens / sum(weights.values())
+    before = {d: round(w * scale) for d, w in weights.items()}
+    existing.daily_total = dict(sorted({**before, **after}.items()))
+    existing.estimated_days = set(before)
+    existing.total_tokens = sum(existing.daily_total.values())
+    existing.lifetime_tokens = existing.total_tokens
 
 
 def merge_manual(live: list[SourceStats], manual: list[SourceStats], today: dt.date) -> list[SourceStats]:
@@ -507,6 +660,7 @@ def merge_manual(live: list[SourceStats], manual: list[SourceStats], today: dt.d
             continue
         # manual augments lifetime + all-time stats + history; fair work stays
         existing.lifetime_tokens = max(existing.lifetime_tokens, m.lifetime_tokens)
+        apply_rollup(existing, m)
         existing.mode = m.mode or existing.mode
         existing.note = m.note or existing.note
         existing.current_streak = max(existing.current_streak, m.current_streak)
@@ -530,9 +684,14 @@ def combine(sources: list[SourceStats], today: dt.date) -> dict[str, Any]:
     activity_days: set[str] = set()
     model_tokens: Counter[str] = Counter()
 
+    daily_total_by_source: dict[str, dict[str, int]] = defaultdict(dict)
+    for s in included:
+        for day, tok in s.daily_total.items():
+            daily_total_by_source[day][s.id] = tok
     for s in included:
         model_tokens.update(s.model_tokens)
         activity_days.update(s.daily_activity)
+        activity_days.update(s.daily_total)
         for day, tok in s.daily_work.items():
             daily_work_totals[day] += tok
             daily_by_source[day][s.id] += tok
@@ -541,7 +700,9 @@ def combine(sources: list[SourceStats], today: dt.date) -> dict[str, Any]:
     lifetime_total = sum(s.lifetime_tokens for s in included)
     # "active days" = days I actually coded with these tools (locally tracked),
     # not the historical activity grid — keeps it consistent with "since <date>".
-    work_days = set(daily_work_totals)
+    work_days = set(daily_work_totals) | set(daily_total_by_source)
+    for s in included:
+        work_days |= set(s.daily_msgs)
     current_streak, longest_streak = streaks(activity_days or work_days, today)
     peak_daily = max((sum(v.values()) for v in daily_by_source.values()), default=0)
     peak_source = max((s.peak_tokens for s in included), default=0)
@@ -562,6 +723,7 @@ def combine(sources: list[SourceStats], today: dt.date) -> dict[str, Any]:
         "leader": leader,
         "daily_work_totals": dict(sorted(daily_work_totals.items())),
         "daily_by_source": {d: dict(v) for d, v in sorted(daily_by_source.items())},
+        "daily_total_by_source": {d: dict(v) for d, v in sorted(daily_total_by_source.items())},
     }
 
 
@@ -611,25 +773,26 @@ def growth_curve(daily_totals: dict[str, int], x: float, y: float, w: float, h: 
     )
 
 
-def share_bars(sources: list[SourceStats], fair_total: int, x: float, y: float, w: float) -> str:
+def share_bars(sources: list[SourceStats], grand_total: int, x: float, y: float, w: float) -> str:
     rows: list[str] = []
-    ordered = sorted(sources, key=lambda s: s.work_tokens, reverse=True)
-    bar_max = max((s.work_tokens for s in ordered), default=1) or 1
+    ordered = sorted(sources, key=lambda s: s.lifetime_tokens, reverse=True)
+    bar_max = max((s.lifetime_tokens for s in ordered), default=1) or 1
     row_h = 34
     bar_y_off = 19
     for i, s in enumerate(ordered):
         ry = y + i * row_h
         model = f' · {s.favorite_model}' if s.favorite_model else ""
-        share = pct(s.work_tokens, fair_total)
+        share = pct(s.lifetime_tokens, grand_total)
         rows.append(
             f'<circle cx="{x + 5}" cy="{ry + 6}" r="4.5" fill="{s.color}"/>'
             f'<text x="{x + 17}" y="{ry + 10}" fill="{TEXT}" font-size="13.5" '
             f'font-weight="600" font-family="{FONT}">{e(s.label)}'
-            f'<tspan fill="{DIM}" font-size="10.5" font-weight="400" font-family="{MONO}">{e(model)}</tspan></text>'
-            f'<text x="{x + w}" y="{ry + 10}" fill="{MUTED}" font-size="12" '
-            f'font-family="{MONO}" text-anchor="end">{fmt_n(s.work_tokens)}  ·  {share}</text>'
+            f'<tspan fill="{MUTED}" font-size="10.5" font-weight="400" font-family="{MONO}">{e(model)}</tspan></text>'
+            f'<text x="{x + w}" y="{ry + 10}" fill="{TEXT}" font-size="12" '
+            f'font-family="{MONO}" text-anchor="end">{fmt_n(s.lifetime_tokens)}'
+            f'<tspan fill="{MUTED}">  ·  {"Grok Bot not metered" if s.daily_msgs else share}</tspan></text>'
             f'<rect x="{x}" y="{ry + bar_y_off}" width="{w}" height="9" rx="4.5" fill="{EMPTY_CELL}"/>'
-            f'<rect x="{x}" y="{ry + bar_y_off}" width="{max(3, w * s.work_tokens / bar_max):.1f}" '
+            f'<rect x="{x}" y="{ry + bar_y_off}" width="{max(3, w * s.lifetime_tokens / bar_max):.1f}" '
             f'height="9" rx="4.5" fill="{s.color}"/>'
         )
     return "\n  ".join(rows)
@@ -660,17 +823,22 @@ def stat_chips(combined: dict[str, Any], x: float, y: float, w: float, pad: floa
     return "\n  ".join(chips)
 
 
+LANE_FLOOR = 100_000  # tokens/day at which a cell is at its dimmest
+
+
 def activity_color(color: str, value: int, max_value: int) -> str:
+    """Log scale shared by every lane: a brighter cell is a heavier day,
+    whichever tool it belongs to."""
     if value <= 0:
         return EMPTY_CELL
-    if max_value <= 0:
-        return blend(EMPTY_CELL, color, 0.46)
-    intensity = 0.28 + 0.70 * (math.log1p(value) / math.log1p(max_value))
-    return blend(EMPTY_CELL, color, intensity)
+    top = math.log10(max(max_value, LANE_FLOOR * 10))
+    low = math.log10(LANE_FLOOR)
+    t = (math.log10(max(value, 1)) - low) / (top - low)
+    return blend(EMPTY_CELL, color, 0.24 + 0.76 * max(0.0, min(1.0, t)))
 
 
 def activity_lanes(sources: list[SourceStats], today: dt.date,
-                   cell: int = 9, gap: int = 3) -> tuple[str, int, int]:
+                   cell: int = 12, gap: int = 3) -> tuple[str, int, int]:
     step = cell + gap
     label_w = 132
     lane_h = 7 * step - gap
@@ -694,15 +862,18 @@ def activity_lanes(sources: list[SourceStats], today: dt.date,
         for (_, _), (label, x) in sorted(month_x.items())
     ]
     ordered = sorted(sources, key=lambda s: s.lifetime_tokens, reverse=True)
+    max_value = max((v for s in ordered for v in s.daily_total.values()), default=0)
     for index, s in enumerate(ordered):
         y0 = 10 + index * (lane_h + lane_gap)
-        max_value = max(s.daily_activity.values(), default=0)
+        max_msgs = max(s.daily_msgs.values(), default=0)
+        sub = (f"activity · {len(set(s.daily_msgs) | set(s.daily_total))} days"
+               if s.daily_msgs else f"{fmt_n(s.lifetime_tokens)} tokens")
         parts.append(
             f'<circle cx="4" cy="{y0 + 7}" r="4" fill="{s.color}"/>'
             f'<text x="14" y="{y0 + 11}" fill="{TEXT}" font-size="12.5" font-weight="600" '
             f'font-family="{FONT}">{e(shorten(s.label, 16))}</text>'
             f'<text x="14" y="{y0 + 27}" fill="{MUTED}" font-size="9.5" font-family="{MONO}">'
-            f'{fmt_n(s.lifetime_tokens)}</text>'
+            f'{sub}</text>'
         )
         for col in range(columns):
             week = start + dt.timedelta(days=col * 7)
@@ -711,17 +882,22 @@ def activity_lanes(sources: list[SourceStats], today: dt.date,
                 if day > today:
                     continue
                 key = day.isoformat()
-                value = s.daily_activity.get(key, 0)
-                exact = s.daily_work.get(key, 0) or s.daily_tokens.get(key, 0)
-                if exact:
-                    tip = f"{key}: {s.label} {fmt_n(exact)} tokens"
-                elif value:
-                    tip = f"{key}: {s.label} active"
+                value = s.daily_total.get(key, 0)
+                if value:
+                    approx = "about " if key in s.estimated_days else ""
+                    tip = f"{key}: {s.label} {approx}{fmt_n(value)} tokens"
                 else:
                     tip = f"{key}: no {s.label}"
+                fill = activity_color(s.color, value, max_value)
+                msgs = s.daily_msgs.get(key, 0)
+                if msgs and not value:
+                    # no token count for these days: shade by message count
+                    t = math.log1p(msgs) / math.log1p(max_msgs)
+                    fill = blend(EMPTY_CELL, s.color, 0.3 + 0.7 * t)
+                    tip = f"{key}: {s.label} Bot, {msgs} messages (tokens not metered)"
                 parts.append(
                     f'<rect x="{label_w + col * step}" y="{y0 + row * step}" width="{cell}" '
-                    f'height="{cell}" rx="2" fill="{activity_color(s.color, value, max_value)}">'
+                    f'height="{cell}" rx="2" fill="{fill}">'
                     f"<title>{e(tip)}</title></rect>"
                 )
     width = label_w + columns * step - gap
@@ -750,24 +926,11 @@ def tokens_by_project() -> dict[str, int]:
     working path; Codex sessions carry a cwd in session_meta."""
     proj: dict[str, int] = defaultdict(int)
 
-    for d in glob.glob(str(CLAUDE_PROJECTS_DIR / "*")):
-        if not os.path.isdir(d):
-            continue
-        total = 0
-        for f in glob.glob(os.path.join(d, "**", "*.jsonl"), recursive=True):
-            try:
-                with open(f, encoding="utf-8", errors="ignore") as fp:
-                    for line in fp:
-                        try:
-                            m = json.loads(line).get("message", {})
-                            if m.get("role") == "assistant":
-                                total += token_count_from_usage(m.get("usage"))
-                        except Exception:
-                            pass
-            except OSError:
-                pass
-        if total:
-            proj[os.path.basename(d)] += total
+    root = str(CLAUDE_PROJECTS_DIR)
+    files = glob.glob(str(CLAUDE_PROJECTS_DIR / "**" / "*.jsonl"), recursive=True)
+    for file_name, _day, _model, work, _total in claude_messages(files):
+        folder = os.path.relpath(file_name, root).split(os.sep)[0]
+        proj[folder] += work
 
     for f in glob.glob(str(CODEX_SESSIONS_DIR / "**" / "*.jsonl"), recursive=True):
         cwd, tok = None, 0
@@ -847,24 +1010,30 @@ def generate_svg(sources: list[SourceStats], combined: dict[str, Any],
     bars_w = inner - 330
     bars_y = 34
     share_h = len(sources) * 34
-    y_lanes = max(eff_sub_y, bars_y + share_h) + 30
+    y_lanes_label = max(eff_sub_y, bars_y + share_h) + 22
+    y_lanes = y_lanes_label + 30
+    since = min((d for s in sources for d in s.daily_total), default=today.isoformat())
+    since_txt = dt.date.fromisoformat(since).strftime("%b %Y")
     H = y_lanes + lanes_h + pad
 
     p: list[str] = [
         f'<rect width="{W}" height="{H}" rx="14" fill="{BG}" stroke="{BORDER}"/>',
         # label row: metric name (left) + handle/freshness (right)
         f'<text x="{pad}" y="{y_meta}" fill="{MUTED}" font-size="11" letter-spacing="0.5" '
-        f'font-family="{FONT}">TOTAL USAGE <tspan fill="{DIM}" letter-spacing="0">· tokens across every AI coding tool</tspan></text>',
+        f'font-family="{FONT}">TOKEN USAGE <tspan fill="{DIM}" letter-spacing="0">· every AI coding tool, since {since_txt}</tspan></text>',
         f'<text x="{W - pad}" y="{y_meta}" fill="{DIM}" font-size="11" font-family="{MONO}" '
         f'text-anchor="end">@{e(username)} · updated {today.isoformat()}</text>',
         # total-usage headline number (left)
         f'<text x="{pad}" y="{eff_num_y}" fill="{TEXT}" font-size="38" font-weight="800" '
         f'font-family="{FONT}">{fmt_n(lifetime)}<tspan fill="{MUTED}" font-size="16" font-weight="500"> tokens</tspan></text>',
         f'<text x="{pad}" y="{eff_sub_y}" fill="{MUTED}" font-size="11.5" font-family="{FONT}">'
-        f'{fmt_n(fair)} work tokens · {combined["sessions"]:,} sessions · '
-        f'<tspan fill="{DIM}">{combined["active_days"]} active days</tspan></text>',
+        f'{combined["sessions"]:,} sessions · {combined["active_days"]} active days · '
+        f'<tspan fill="{DIM}">cache included</tspan></text>',
         # most-used ranking (right)
-        share_bars(sources, fair, bars_x, bars_y, bars_w),
+        share_bars(sources, lifetime, bars_x, bars_y, bars_w),
+        f'<text x="{pad}" y="{y_lanes_label}" fill="{MUTED}" font-size="11" letter-spacing="0.5" '
+        f'font-family="{FONT}">USAGE OVER TIME <tspan fill="{DIM}" letter-spacing="0">'
+        f'· one square per day, brighter = more tokens</tspan></text>',
         # activity timeline, one lane per tool (full width)
         f'<g transform="translate({pad},{y_lanes})">\n    {lanes_svg}\n  </g>',
     ]
@@ -893,6 +1062,9 @@ def write_summary(path: Path, sources: list[SourceStats], combined: dict[str, An
             {
                 "id": s.id, "label": s.label, "mode": s.mode,
                 "work_tokens": s.work_tokens, "lifetime_tokens": s.lifetime_tokens,
+                "daily_total": s.daily_total,
+                "daily_messages": s.daily_msgs,
+                "estimated_through": max(s.estimated_days, default=""),
                 "sessions": s.sessions, "active_days": s.active_days,
                 "current_streak": s.current_streak, "longest_streak": s.longest_streak,
                 "peak_tokens": s.peak_tokens, "longest_task_seconds": s.longest_task_seconds,
@@ -903,6 +1075,7 @@ def write_summary(path: Path, sources: list[SourceStats], combined: dict[str, An
         ],
         "daily_work_totals": combined["daily_work_totals"],
         "daily_by_source": combined["daily_by_source"],
+        "daily_total_by_source": combined["daily_total_by_source"],
     }
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(payload, indent=2, sort_keys=True) + "\n", encoding="utf-8")
@@ -920,9 +1093,9 @@ def main() -> int:
 
     today = dt.date.fromisoformat(args.today) if args.today else dt.date.today()
     live = [load_claude(today), load_codex(today), load_grok(today)]
-    live = [s for s in live if s.work_tokens or s.daily_work or s.note]
+    live = [s for s in live if s.work_tokens or s.daily_work or s.daily_msgs or s.note]
     sources = merge_manual(live, load_manual(Path(args.manual).expanduser(), today), today)
-    sources = [s for s in sources if s.work_tokens or s.daily_work or s.lifetime_tokens]
+    sources = [s for s in sources if s.work_tokens or s.daily_work or s.lifetime_tokens or s.daily_msgs]
     combined = combine(sources, today)
     efficiency = compute_efficiency(tokens_by_project(),
                                     load_shipped(Path(args.shipped).expanduser()))
@@ -938,7 +1111,7 @@ def main() -> int:
           f"{fmt_n(efficiency['tracked_tokens'])} tracked)")
     print(f"fair total: {fmt_n(combined['fair_total'])}  ·  lifetime: {fmt_n(combined['lifetime_total'])}")
     for s in sorted(sources, key=lambda s: s.work_tokens, reverse=True):
-        print(f"- {s.label}: fair {fmt_n(s.work_tokens)} · lifetime {fmt_n(s.lifetime_tokens)} ({s.mode})")
+        print(f"- {s.label}: fair {fmt_n(s.work_tokens)} · total {fmt_n(s.lifetime_tokens)} ({s.mode})")
     return 0
 
 

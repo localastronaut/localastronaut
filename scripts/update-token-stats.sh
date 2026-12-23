@@ -35,12 +35,12 @@ if [ "$COMMIT" -eq 0 ]; then
   exit 0
 fi
 
-if [ -z "$(git status --porcelain -- README.md ai-token-stats.svg data/token-stats.json)" ]; then
+if [ -z "$(git status --porcelain -- README.md ai-token-stats.svg data/token-stats.json data/grokbot-activity.json)" ]; then
   echo "[token-stats] no profile stats changes"
   exit 0
 fi
 
-git add README.md ai-token-stats.svg data/token-stats.json
+git add README.md ai-token-stats.svg data/token-stats.json data/grokbot-activity.json
 git commit -m "chore: update AI token stats [skip ci]"
 
 if [ "$PUSH" -eq 1 ]; then
