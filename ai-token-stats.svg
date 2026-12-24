@@ -1,11 +1,11 @@
 <svg width="940" height="564" viewBox="0 0 940 564" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI coding token usage">
   <rect width="940" height="564" rx="14" fill="#0d1117" stroke="#30363d"/>
   <text x="28" y="24" fill="#7d8590" font-size="11" letter-spacing="0.5" font-family="system-ui,-apple-system,sans-serif">TOKEN USAGE <tspan fill="#4b5563" letter-spacing="0">· every AI coding tool, since Aug 2025</tspan></text>
-  <text x="912" y="24" fill="#4b5563" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">@localastronaut · updated 2026-12-23</text>
-  <text x="28" y="64" fill="#e6edf3" font-size="38" font-weight="800" font-family="system-ui,-apple-system,sans-serif">24.1B<tspan fill="#7d8590" font-size="16" font-weight="500"> tokens</tspan></text>
-  <text x="28" y="86" fill="#7d8590" font-size="11.5" font-family="system-ui,-apple-system,sans-serif">748 sessions · 235 active days · <tspan fill="#4b5563">cache included</tspan></text>
-  <circle cx="363" cy="40" r="4.5" fill="#d97757"/><text x="375" y="44" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Claude Code<tspan fill="#7d8590" font-size="10.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace"> · Opus 5.5</tspan></text><text x="912" y="44" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">18.8B<tspan fill="#7d8590">  ·  78%</tspan></text><rect x="358" y="53" width="554" height="9" rx="4.5" fill="#1c2128"/><rect x="358" y="53" width="554.0" height="9" rx="4.5" fill="#d97757"/>
-  <circle cx="363" cy="74" r="4.5" fill="#10a37f"/><text x="375" y="78" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">ChatGPT Codex<tspan fill="#7d8590" font-size="10.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace"> · GPT-6.3 Astra</tspan></text><text x="912" y="78" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">5.3B<tspan fill="#7d8590">  ·  22%</tspan></text><rect x="358" y="87" width="554" height="9" rx="4.5" fill="#1c2128"/><rect x="358" y="87" width="156.9" height="9" rx="4.5" fill="#10a37f"/>
+  <text x="912" y="24" fill="#4b5563" font-size="11" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">@localastronaut · updated 2026-12-24</text>
+  <text x="28" y="64" fill="#e6edf3" font-size="38" font-weight="800" font-family="system-ui,-apple-system,sans-serif">25.2B<tspan fill="#7d8590" font-size="16" font-weight="500"> tokens</tspan></text>
+  <text x="28" y="86" fill="#7d8590" font-size="11.5" font-family="system-ui,-apple-system,sans-serif">824 sessions · 238 active days · <tspan fill="#4b5563">cache included</tspan></text>
+  <circle cx="363" cy="40" r="4.5" fill="#d97757"/><text x="375" y="44" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Claude Code<tspan fill="#7d8590" font-size="10.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace"> · Opus 5.5</tspan></text><text x="912" y="44" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">18.9B<tspan fill="#7d8590">  ·  75%</tspan></text><rect x="358" y="53" width="554" height="9" rx="4.5" fill="#1c2128"/><rect x="358" y="53" width="554.0" height="9" rx="4.5" fill="#d97757"/>
+  <circle cx="363" cy="74" r="4.5" fill="#10a37f"/><text x="375" y="78" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">ChatGPT Codex<tspan fill="#7d8590" font-size="10.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace"> · GPT-6.3 Astra</tspan></text><text x="912" y="78" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">6.3B<tspan fill="#7d8590">  ·  25%</tspan></text><rect x="358" y="87" width="554" height="9" rx="4.5" fill="#1c2128"/><rect x="358" y="87" width="183.8" height="9" rx="4.5" fill="#10a37f"/>
   <circle cx="363" cy="108" r="4.5" fill="#9ea7b3"/><text x="375" y="112" fill="#e6edf3" font-size="13.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Grok<tspan fill="#7d8590" font-size="10.5" font-weight="400" font-family="ui-monospace,SFMono-Regular,Menlo,monospace"> · Grok Build</tspan></text><text x="912" y="112" fill="#e6edf3" font-size="12" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" text-anchor="end">19.2K<tspan fill="#7d8590">  ·  Grok Bot not metered</tspan></text><rect x="358" y="121" width="554" height="9" rx="4.5" fill="#1c2128"/><rect x="358" y="121" width="3.0" height="9" rx="4.5" fill="#9ea7b3"/>
   <text x="28" y="158" fill="#7d8590" font-size="11" letter-spacing="0.5" font-family="system-ui,-apple-system,sans-serif">USAGE OVER TIME <tspan fill="#4b5563" letter-spacing="0">· one square per day, brighter = more tokens</tspan></text>
   <g transform="translate(28,188)">
@@ -20,7 +20,7 @@
     <text x="672" y="-9" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Oct</text>
     <text x="732" y="-9" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Nov</text>
     <text x="807" y="-9" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">Dec</text>
-    <circle cx="4" cy="17" r="4" fill="#d97757"/><text x="14" y="21" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Claude Code</text><text x="14" y="37" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">18.8B tokens</text>
+    <circle cx="4" cy="17" r="4" fill="#d97757"/><text x="14" y="21" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Claude Code</text><text x="14" y="37" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">18.9B tokens</text>
     <rect x="132" y="10" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no Claude Code</title></rect>
     <rect x="132" y="25" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no Claude Code</title></rect>
     <rect x="132" y="40" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-21: no Claude Code</title></rect>
@@ -359,8 +359,9 @@
     <rect x="837" y="100" width="12" height="12" rx="2" fill="#cd7154"><title>2026-12-20: Claude Code 510.4M tokens</title></rect>
     <rect x="852" y="10" width="12" height="12" rx="2" fill="#d37456"><title>2026-12-21: Claude Code 767.3M tokens</title></rect>
     <rect x="852" y="25" width="12" height="12" rx="2" fill="#bf6b50"><title>2026-12-22: Claude Code 201.5M tokens</title></rect>
-    <rect x="852" y="40" width="12" height="12" rx="2" fill="#b4664e"><title>2026-12-23: Claude Code 104.7M tokens</title></rect>
-    <circle cx="4" cy="135" r="4" fill="#10a37f"/><text x="14" y="139" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">ChatGPT Codex</text><text x="14" y="155" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">5.3B tokens</text>
+    <rect x="852" y="40" width="12" height="12" rx="2" fill="#b4664e"><title>2026-12-23: Claude Code 104.8M tokens</title></rect>
+    <rect x="852" y="55" width="12" height="12" rx="2" fill="#b9684f"><title>2026-12-24: Claude Code 139.6M tokens</title></rect>
+    <circle cx="4" cy="135" r="4" fill="#10a37f"/><text x="14" y="139" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">ChatGPT Codex</text><text x="14" y="155" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">6.3B tokens</text>
     <rect x="132" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no ChatGPT Codex</title></rect>
     <rect x="132" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no ChatGPT Codex</title></rect>
     <rect x="132" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-21: no ChatGPT Codex</title></rect>
@@ -375,126 +376,126 @@
     <rect x="147" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-30: no ChatGPT Codex</title></rect>
     <rect x="147" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-31: no ChatGPT Codex</title></rect>
     <rect x="147" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-02-01: no ChatGPT Codex</title></rect>
-    <rect x="162" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-02: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="162" y="143" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-03: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="162" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-04: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="162" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-05: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="162" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-06: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="162" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-07: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="162" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-08: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="177" y="128" width="12" height="12" rx="2" fill="#128a6e"><title>2026-02-09: ChatGPT Codex about 106.0M tokens</title></rect>
-    <rect x="177" y="143" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-10: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="177" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-11: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="177" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-12: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="177" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-13: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="177" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-14: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="177" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-15: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="192" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-16: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="162" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-02: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="162" y="143" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-03: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="162" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-04: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="162" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-05: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="162" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-06: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="162" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-07: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="162" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-08: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="177" y="128" width="12" height="12" rx="2" fill="#128a6e"><title>2026-02-09: ChatGPT Codex about 103.2M tokens</title></rect>
+    <rect x="177" y="143" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-10: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="177" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-11: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="177" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-12: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="177" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-13: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="177" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-14: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="177" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-15: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="192" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-16: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="192" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-02-17: no ChatGPT Codex</title></rect>
-    <rect x="192" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-18: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="192" y="173" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-19: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="192" y="188" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-20: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="192" y="203" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-21: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="192" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-02-22: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="207" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-23: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="207" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-24: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="207" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-25: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="207" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-26: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="207" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-27: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="207" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-28: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="192" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-18: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="192" y="173" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-19: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="192" y="188" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-20: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="192" y="203" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-21: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="192" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-02-22: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="207" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-23: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="207" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-24: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="207" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-25: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="207" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-26: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="207" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-27: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="207" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-02-28: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="207" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-03-01: no ChatGPT Codex</title></rect>
     <rect x="222" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-03-02: no ChatGPT Codex</title></rect>
-    <rect x="222" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-03: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="222" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-04: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="222" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-05: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="222" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-06: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="222" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-07: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="222" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-03: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="222" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-04: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="222" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-05: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="222" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-06: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="222" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-07: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="222" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-03-08: no ChatGPT Codex</title></rect>
-    <rect x="237" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-09: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="237" y="143" width="12" height="12" rx="2" fill="#13866b"><title>2026-03-10: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="237" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-11: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="237" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-12: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="237" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-13: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="237" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-14: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="237" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-15: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="237" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-09: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="237" y="143" width="12" height="12" rx="2" fill="#13856b"><title>2026-03-10: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="237" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-11: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="237" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-12: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="237" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-13: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="237" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-14: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="237" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-15: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="252" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-03-16: no ChatGPT Codex</title></rect>
-    <rect x="252" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-17: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="252" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-18: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="252" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-17: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="252" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-18: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="252" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-03-19: no ChatGPT Codex</title></rect>
-    <rect x="252" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-20: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="252" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-21: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="252" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-03-22: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="267" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-23: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="267" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-24: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="252" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-20: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="252" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-21: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="252" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-03-22: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="267" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-23: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="267" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-24: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="267" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-03-25: no ChatGPT Codex</title></rect>
-    <rect x="267" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-26: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="267" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-27: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="267" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-28: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="267" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-03-29: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="282" y="128" width="12" height="12" rx="2" fill="#128d70"><title>2026-03-30: ChatGPT Codex about 141.3M tokens</title></rect>
-    <rect x="282" y="143" width="12" height="12" rx="2" fill="#13866b"><title>2026-03-31: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="282" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-01: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="282" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-02: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="282" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-03: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="282" y="203" width="12" height="12" rx="2" fill="#13866b"><title>2026-04-04: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="282" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-04-05: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="297" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-06: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="297" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-07: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="297" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-08: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="297" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-09: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="297" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-10: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="297" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-11: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="297" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-04-12: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="312" y="128" width="12" height="12" rx="2" fill="#13866b"><title>2026-04-13: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="312" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-14: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="267" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-26: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="267" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-27: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="267" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-03-28: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="267" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-03-29: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="282" y="128" width="12" height="12" rx="2" fill="#128d70"><title>2026-03-30: ChatGPT Codex about 137.7M tokens</title></rect>
+    <rect x="282" y="143" width="12" height="12" rx="2" fill="#13856b"><title>2026-03-31: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="282" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-01: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="282" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-02: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="282" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-03: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="282" y="203" width="12" height="12" rx="2" fill="#13856b"><title>2026-04-04: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="282" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-04-05: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="297" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-06: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="297" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-07: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="297" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-08: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="297" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-09: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="297" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-10: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="297" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-11: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="297" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-04-12: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="312" y="128" width="12" height="12" rx="2" fill="#13856b"><title>2026-04-13: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="312" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-14: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="312" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-15: no ChatGPT Codex</title></rect>
-    <rect x="312" y="173" width="12" height="12" rx="2" fill="#13866b"><title>2026-04-16: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="312" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-17: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="312" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-18: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="312" y="173" width="12" height="12" rx="2" fill="#13856b"><title>2026-04-16: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="312" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-17: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="312" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-18: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="312" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-19: no ChatGPT Codex</title></rect>
     <rect x="327" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-20: no ChatGPT Codex</title></rect>
     <rect x="327" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-21: no ChatGPT Codex</title></rect>
-    <rect x="327" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-22: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="327" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-23: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="327" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-24: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="327" y="203" width="12" height="12" rx="2" fill="#13866b"><title>2026-04-25: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="327" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-26: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="342" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-27: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="327" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-22: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="327" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-23: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="327" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-24: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="327" y="203" width="12" height="12" rx="2" fill="#13856b"><title>2026-04-25: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="327" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-26: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="342" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-04-27: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="342" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-28: no ChatGPT Codex</title></rect>
     <rect x="342" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-29: no ChatGPT Codex</title></rect>
     <rect x="342" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-04-30: no ChatGPT Codex</title></rect>
-    <rect x="342" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-01: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="342" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-02: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="342" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-03: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="357" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-04: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="357" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-05: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="357" y="158" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-06: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="357" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-07: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="342" y="188" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-01: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="342" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-02: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="342" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-03: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="357" y="128" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-04: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="357" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-05: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="357" y="158" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-06: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="357" y="173" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-07: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="357" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-08: no ChatGPT Codex</title></rect>
-    <rect x="357" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-09: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="357" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-10: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="372" y="128" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-11: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="372" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-12: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="372" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-13: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="372" y="173" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-14: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="372" y="188" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-15: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="372" y="203" width="12" height="12" rx="2" fill="#128a6e"><title>2026-05-16: ChatGPT Codex about 106.0M tokens</title></rect>
-    <rect x="372" y="218" width="12" height="12" rx="2" fill="#128d70"><title>2026-05-17: ChatGPT Codex about 141.3M tokens</title></rect>
-    <rect x="387" y="128" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-18: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="387" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-19: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="357" y="203" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-09: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="357" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-10: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="372" y="128" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-11: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="372" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-12: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="372" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-13: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="372" y="173" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-14: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="372" y="188" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-15: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="372" y="203" width="12" height="12" rx="2" fill="#128a6e"><title>2026-05-16: ChatGPT Codex about 103.2M tokens</title></rect>
+    <rect x="372" y="218" width="12" height="12" rx="2" fill="#128d70"><title>2026-05-17: ChatGPT Codex about 137.7M tokens</title></rect>
+    <rect x="387" y="128" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-18: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="387" y="143" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-19: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="387" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-20: no ChatGPT Codex</title></rect>
     <rect x="387" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-21: no ChatGPT Codex</title></rect>
     <rect x="387" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-22: no ChatGPT Codex</title></rect>
     <rect x="387" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-23: no ChatGPT Codex</title></rect>
-    <rect x="387" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-24: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="387" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-24: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="402" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-25: no ChatGPT Codex</title></rect>
     <rect x="402" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-26: no ChatGPT Codex</title></rect>
-    <rect x="402" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-27: ChatGPT Codex about 35.3M tokens</title></rect>
+    <rect x="402" y="158" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-27: ChatGPT Codex about 34.4M tokens</title></rect>
     <rect x="402" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-28: no ChatGPT Codex</title></rect>
-    <rect x="402" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-05-29: no ChatGPT Codex</title></rect>
-    <rect x="402" y="203" width="12" height="12" rx="2" fill="#13866b"><title>2026-05-30: ChatGPT Codex about 70.7M tokens</title></rect>
-    <rect x="402" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-31: ChatGPT Codex about 35.3M tokens</title></rect>
-    <rect x="417" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-01: no ChatGPT Codex</title></rect>
+    <rect x="402" y="188" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-29: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="402" y="203" width="12" height="12" rx="2" fill="#13856b"><title>2026-05-30: ChatGPT Codex about 68.8M tokens</title></rect>
+    <rect x="402" y="218" width="12" height="12" rx="2" fill="#137e66"><title>2026-05-31: ChatGPT Codex about 34.4M tokens</title></rect>
+    <rect x="417" y="128" width="12" height="12" rx="2" fill="#13856b"><title>2026-06-01: ChatGPT Codex about 68.8M tokens</title></rect>
     <rect x="417" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-02: no ChatGPT Codex</title></rect>
     <rect x="417" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-03: no ChatGPT Codex</title></rect>
     <rect x="417" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-04: no ChatGPT Codex</title></rect>
@@ -507,7 +508,7 @@
     <rect x="432" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-11: no ChatGPT Codex</title></rect>
     <rect x="432" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-12: no ChatGPT Codex</title></rect>
     <rect x="432" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-13: no ChatGPT Codex</title></rect>
-    <rect x="432" y="218" width="12" height="12" rx="2" fill="#13866b"><title>2026-06-14: ChatGPT Codex about 70.7M tokens</title></rect>
+    <rect x="432" y="218" width="12" height="12" rx="2" fill="#13856b"><title>2026-06-14: ChatGPT Codex about 68.8M tokens</title></rect>
     <rect x="447" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-15: no ChatGPT Codex</title></rect>
     <rect x="447" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-16: no ChatGPT Codex</title></rect>
     <rect x="447" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-06-17: no ChatGPT Codex</title></rect>
@@ -548,35 +549,35 @@
     <rect x="522" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-22: no ChatGPT Codex</title></rect>
     <rect x="522" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-23: no ChatGPT Codex</title></rect>
     <rect x="522" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-24: no ChatGPT Codex</title></rect>
-    <rect x="522" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-25: no ChatGPT Codex</title></rect>
+    <rect x="522" y="203" width="12" height="12" rx="2" fill="#17564b"><title>2026-07-25: ChatGPT Codex 772.8K tokens</title></rect>
     <rect x="522" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-26: no ChatGPT Codex</title></rect>
-    <rect x="537" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-27: no ChatGPT Codex</title></rect>
-    <rect x="537" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-28: no ChatGPT Codex</title></rect>
-    <rect x="537" y="158" width="12" height="12" rx="2" fill="#19433f"><title>2026-07-29: ChatGPT Codex 131.6K tokens</title></rect>
+    <rect x="537" y="128" width="12" height="12" rx="2" fill="#156f5c"><title>2026-07-27: ChatGPT Codex 8.6M tokens</title></rect>
+    <rect x="537" y="143" width="12" height="12" rx="2" fill="#184742"><title>2026-07-28: ChatGPT Codex 192.7K tokens</title></rect>
+    <rect x="537" y="158" width="12" height="12" rx="2" fill="#166253"><title>2026-07-29: ChatGPT Codex 2.4M tokens</title></rect>
     <rect x="537" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-30: no ChatGPT Codex</title></rect>
     <rect x="537" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-07-31: no ChatGPT Codex</title></rect>
     <rect x="537" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-01: no ChatGPT Codex</title></rect>
     <rect x="537" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-02: no ChatGPT Codex</title></rect>
-    <rect x="552" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-03: no ChatGPT Codex</title></rect>
-    <rect x="552" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-04: no ChatGPT Codex</title></rect>
-    <rect x="552" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-05: no ChatGPT Codex</title></rect>
+    <rect x="552" y="128" width="12" height="12" rx="2" fill="#166556"><title>2026-08-03: ChatGPT Codex 3.3M tokens</title></rect>
+    <rect x="552" y="143" width="12" height="12" rx="2" fill="#15725e"><title>2026-08-04: ChatGPT Codex 10.5M tokens</title></rect>
+    <rect x="552" y="158" width="12" height="12" rx="2" fill="#15705d"><title>2026-08-05: ChatGPT Codex 9.2M tokens</title></rect>
     <rect x="552" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-06: no ChatGPT Codex</title></rect>
     <rect x="552" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-07: no ChatGPT Codex</title></rect>
     <rect x="552" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-08: no ChatGPT Codex</title></rect>
     <rect x="552" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-09: no ChatGPT Codex</title></rect>
-    <rect x="567" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-10: no ChatGPT Codex</title></rect>
+    <rect x="567" y="128" width="12" height="12" rx="2" fill="#156e5b"><title>2026-08-10: ChatGPT Codex 7.3M tokens</title></rect>
     <rect x="567" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-11: no ChatGPT Codex</title></rect>
     <rect x="567" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-12: no ChatGPT Codex</title></rect>
     <rect x="567" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-13: no ChatGPT Codex</title></rect>
-    <rect x="567" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-14: no ChatGPT Codex</title></rect>
+    <rect x="567" y="188" width="12" height="12" rx="2" fill="#156f5c"><title>2026-08-14: ChatGPT Codex 8.1M tokens</title></rect>
     <rect x="567" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-15: no ChatGPT Codex</title></rect>
     <rect x="567" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-16: no ChatGPT Codex</title></rect>
     <rect x="582" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-17: no ChatGPT Codex</title></rect>
     <rect x="582" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-18: no ChatGPT Codex</title></rect>
-    <rect x="582" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-19: no ChatGPT Codex</title></rect>
-    <rect x="582" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-20: no ChatGPT Codex</title></rect>
-    <rect x="582" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-21: no ChatGPT Codex</title></rect>
-    <rect x="582" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-22: no ChatGPT Codex</title></rect>
+    <rect x="582" y="158" width="12" height="12" rx="2" fill="#166254"><title>2026-08-19: ChatGPT Codex 2.5M tokens</title></rect>
+    <rect x="582" y="173" width="12" height="12" rx="2" fill="#156c5a"><title>2026-08-20: ChatGPT Codex 6.4M tokens</title></rect>
+    <rect x="582" y="188" width="12" height="12" rx="2" fill="#184d46"><title>2026-08-21: ChatGPT Codex 342.0K tokens</title></rect>
+    <rect x="582" y="203" width="12" height="12" rx="2" fill="#185148"><title>2026-08-22: ChatGPT Codex 485.4K tokens</title></rect>
     <rect x="582" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-23: no ChatGPT Codex</title></rect>
     <rect x="597" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-24: no ChatGPT Codex</title></rect>
     <rect x="597" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-08-25: no ChatGPT Codex</title></rect>
@@ -641,8 +642,8 @@
     <rect x="717" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-23: no ChatGPT Codex</title></rect>
     <rect x="717" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-24: no ChatGPT Codex</title></rect>
     <rect x="717" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-25: no ChatGPT Codex</title></rect>
-    <rect x="732" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-26: no ChatGPT Codex</title></rect>
-    <rect x="732" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-27: no ChatGPT Codex</title></rect>
+    <rect x="732" y="128" width="12" height="12" rx="2" fill="#165f52"><title>2026-10-26: ChatGPT Codex 1.9M tokens</title></rect>
+    <rect x="732" y="143" width="12" height="12" rx="2" fill="#156f5c"><title>2026-10-27: ChatGPT Codex 8.5M tokens</title></rect>
     <rect x="732" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-28: no ChatGPT Codex</title></rect>
     <rect x="732" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-29: no ChatGPT Codex</title></rect>
     <rect x="732" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-10-30: no ChatGPT Codex</title></rect>
@@ -659,7 +660,7 @@
     <rect x="762" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-10: no ChatGPT Codex</title></rect>
     <rect x="762" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-11: no ChatGPT Codex</title></rect>
     <rect x="762" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-12: no ChatGPT Codex</title></rect>
-    <rect x="762" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-13: no ChatGPT Codex</title></rect>
+    <rect x="762" y="188" width="12" height="12" rx="2" fill="#15705d"><title>2026-11-13: ChatGPT Codex 9.2M tokens</title></rect>
     <rect x="762" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-14: no ChatGPT Codex</title></rect>
     <rect x="762" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-15: no ChatGPT Codex</title></rect>
     <rect x="777" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-16: no ChatGPT Codex</title></rect>
@@ -670,37 +671,38 @@
     <rect x="777" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-21: no ChatGPT Codex</title></rect>
     <rect x="777" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-22: no ChatGPT Codex</title></rect>
     <rect x="792" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-23: no ChatGPT Codex</title></rect>
-    <rect x="792" y="143" width="12" height="12" rx="2" fill="#184b44"><title>2026-11-24: ChatGPT Codex 271.5K tokens</title></rect>
+    <rect x="792" y="143" width="12" height="12" rx="2" fill="#147862"><title>2026-11-24: ChatGPT Codex 19.8M tokens</title></rect>
     <rect x="792" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-25: no ChatGPT Codex</title></rect>
     <rect x="792" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-26: no ChatGPT Codex</title></rect>
-    <rect x="792" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-27: no ChatGPT Codex</title></rect>
-    <rect x="792" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-28: no ChatGPT Codex</title></rect>
+    <rect x="792" y="188" width="12" height="12" rx="2" fill="#175b4f"><title>2026-11-27: ChatGPT Codex 1.3M tokens</title></rect>
+    <rect x="792" y="203" width="12" height="12" rx="2" fill="#165e51"><title>2026-11-28: ChatGPT Codex 1.7M tokens</title></rect>
     <rect x="792" y="218" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-29: no ChatGPT Codex</title></rect>
     <rect x="807" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-11-30: no ChatGPT Codex</title></rect>
     <rect x="807" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-01: no ChatGPT Codex</title></rect>
     <rect x="807" y="158" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-02: no ChatGPT Codex</title></rect>
     <rect x="807" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-03: no ChatGPT Codex</title></rect>
-    <rect x="807" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-04: no ChatGPT Codex</title></rect>
-    <rect x="807" y="203" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-05: no ChatGPT Codex</title></rect>
-    <rect x="807" y="218" width="12" height="12" rx="2" fill="#184d45"><title>2026-12-06: ChatGPT Codex 323.5K tokens</title></rect>
-    <rect x="822" y="128" width="12" height="12" rx="2" fill="#175b4f"><title>2026-12-07: ChatGPT Codex 1.2M tokens</title></rect>
-    <rect x="822" y="143" width="12" height="12" rx="2" fill="#184f47"><title>2026-12-08: ChatGPT Codex 422.6K tokens</title></rect>
-    <rect x="822" y="158" width="12" height="12" rx="2" fill="#184a44"><title>2026-12-09: ChatGPT Codex 259.5K tokens</title></rect>
-    <rect x="822" y="173" width="12" height="12" rx="2" fill="#19403d"><title>2026-12-10: ChatGPT Codex 65.4K tokens</title></rect>
+    <rect x="807" y="188" width="12" height="12" rx="2" fill="#175a4e"><title>2026-12-04: ChatGPT Codex 1.2M tokens</title></rect>
+    <rect x="807" y="203" width="12" height="12" rx="2" fill="#166555"><title>2026-12-05: ChatGPT Codex 3.1M tokens</title></rect>
+    <rect x="807" y="218" width="12" height="12" rx="2" fill="#147963"><title>2026-12-06: ChatGPT Codex 20.4M tokens</title></rect>
+    <rect x="822" y="128" width="12" height="12" rx="2" fill="#13876c"><title>2026-12-07: ChatGPT Codex 76.2M tokens</title></rect>
+    <rect x="822" y="143" width="12" height="12" rx="2" fill="#14735f"><title>2026-12-08: ChatGPT Codex 12.4M tokens</title></rect>
+    <rect x="822" y="158" width="12" height="12" rx="2" fill="#156e5c"><title>2026-12-09: ChatGPT Codex 7.8M tokens</title></rect>
+    <rect x="822" y="173" width="12" height="12" rx="2" fill="#166153"><title>2026-12-10: ChatGPT Codex 2.3M tokens</title></rect>
     <rect x="822" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-11: no ChatGPT Codex</title></rect>
-    <rect x="822" y="203" width="12" height="12" rx="2" fill="#184f47"><title>2026-12-12: ChatGPT Codex 418.8K tokens</title></rect>
-    <rect x="822" y="218" width="12" height="12" rx="2" fill="#17584d"><title>2026-12-13: ChatGPT Codex 980.1K tokens</title></rect>
-    <rect x="837" y="128" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-14: no ChatGPT Codex</title></rect>
+    <rect x="822" y="203" width="12" height="12" rx="2" fill="#147963"><title>2026-12-12: ChatGPT Codex 21.7M tokens</title></rect>
+    <rect x="822" y="218" width="12" height="12" rx="2" fill="#138269"><title>2026-12-13: ChatGPT Codex 50.9M tokens</title></rect>
+    <rect x="837" y="128" width="12" height="12" rx="2" fill="#15705d"><title>2026-12-14: ChatGPT Codex 9.2M tokens</title></rect>
     <rect x="837" y="143" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-15: no ChatGPT Codex</title></rect>
-    <rect x="837" y="158" width="12" height="12" rx="2" fill="#17564b"><title>2026-12-16: ChatGPT Codex 752.9K tokens</title></rect>
+    <rect x="837" y="158" width="12" height="12" rx="2" fill="#138269"><title>2026-12-16: ChatGPT Codex 49.8M tokens</title></rect>
     <rect x="837" y="173" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-17: no ChatGPT Codex</title></rect>
     <rect x="837" y="188" width="12" height="12" rx="2" fill="#1c2128"><title>2026-12-18: no ChatGPT Codex</title></rect>
-    <rect x="837" y="203" width="12" height="12" rx="2" fill="#184e46"><title>2026-12-19: ChatGPT Codex 360.3K tokens</title></rect>
-    <rect x="837" y="218" width="12" height="12" rx="2" fill="#166052"><title>2026-12-20: ChatGPT Codex 2.1M tokens</title></rect>
-    <rect x="852" y="128" width="12" height="12" rx="2" fill="#166052"><title>2026-12-21: ChatGPT Codex 2.0M tokens</title></rect>
-    <rect x="852" y="143" width="12" height="12" rx="2" fill="#165d50"><title>2026-12-22: ChatGPT Codex 1.5M tokens</title></rect>
-    <rect x="852" y="158" width="12" height="12" rx="2" fill="#166253"><title>2026-12-23: ChatGPT Codex 2.3M tokens</title></rect>
-    <circle cx="4" cy="253" r="4" fill="#9ea7b3"/><text x="14" y="257" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Grok</text><text x="14" y="273" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">activity · 28 days</text>
+    <rect x="837" y="203" width="12" height="12" rx="2" fill="#147a63"><title>2026-12-19: ChatGPT Codex 22.8M tokens</title></rect>
+    <rect x="837" y="218" width="12" height="12" rx="2" fill="#128e71"><title>2026-12-20: ChatGPT Codex 157.4M tokens</title></rect>
+    <rect x="852" y="128" width="12" height="12" rx="2" fill="#128c70"><title>2026-12-21: ChatGPT Codex 128.9M tokens</title></rect>
+    <rect x="852" y="143" width="12" height="12" rx="2" fill="#12896e"><title>2026-12-22: ChatGPT Codex 100.0M tokens</title></rect>
+    <rect x="852" y="158" width="12" height="12" rx="2" fill="#128c70"><title>2026-12-23: ChatGPT Codex 131.5M tokens</title></rect>
+    <rect x="852" y="173" width="12" height="12" rx="2" fill="#13866b"><title>2026-12-24: ChatGPT Codex 71.5M tokens</title></rect>
+    <circle cx="4" cy="253" r="4" fill="#9ea7b3"/><text x="14" y="257" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,sans-serif">Grok</text><text x="14" y="273" fill="#7d8590" font-size="9.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace">activity · 29 days</text>
     <rect x="132" y="246" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-19: no Grok</title></rect>
     <rect x="132" y="261" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-20: no Grok</title></rect>
     <rect x="132" y="276" width="12" height="12" rx="2" fill="#1c2128"><title>2026-01-21: no Grok</title></rect>
@@ -1040,5 +1042,6 @@
     <rect x="852" y="246" width="12" height="12" rx="2" fill="#929ba6"><title>2026-12-21: Grok Bot, 179 messages (tokens not metered)</title></rect>
     <rect x="852" y="261" width="12" height="12" rx="2" fill="#9ea7b3"><title>2026-12-22: Grok Bot, 388 messages (tokens not metered)</title></rect>
     <rect x="852" y="276" width="12" height="12" rx="2" fill="#939ca7"><title>2026-12-23: Grok Bot, 188 messages (tokens not metered)</title></rect>
+    <rect x="852" y="291" width="12" height="12" rx="2" fill="#919aa5"><title>2026-12-24: Grok Bot, 167 messages (tokens not metered)</title></rect>
   </g>
 </svg>
